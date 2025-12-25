@@ -1,0 +1,62 @@
+Title: Faculty Publications 2018-2019
+
+**Abstract**  
+The ILR School’s primary mission is to produce scholarly research. In a typical academic year, faculty publish or have accepted for publication over 25 books, edited volumes, and monographs, 170 articles and chapters, and numerous book reviews. Many manuscripts are submitted, presented at professional meetings, or circulated as working papers. The faculty’s research consistently appears in top industrial‑relations, social‑science, and statistics journals.
+
+---
+
+### Introduction  
+*Not provided in the document.*
+
+### Methodology  
+*Not provided in the document.*
+
+### Results  
+*Not provided in the document.*
+
+### Conclusion  
+*Not provided in the document.*
+
+---
+
+## References  
+(The references are listed verbatim as they appear in the document.)
+
+- Abowd, John. “Effects of a Government‑Academic Partnership: Has the NSF‑Census Bureau Research Network Helped Improve the US Statistical System?” (with Weinberg, D.H., Belli, R.F., Cressie, N., Folch, D.C., Holan, S.H., Levenstein, M.C., Olson, K.M., Reiter, J.P., Shapiro, M.D., Smyth, J.D., Soh, L.-K., Spencer, B.D., Spielman, S.E., Vilhuber, L., Wikle, C.K.) *Journal of Survey Statistics and Methodology*, https://doi.org/10.1093/jssam/smy023  
+- Abowd, John. “Understanding Database Reconstruction Attacks on Public Data.” (with Garfinkel, S.L., Martindale, C.) *ACMQueue*, 6th Edition, Vol. 16, pp. 28‑53, 2018.  
+- Abowd, John. “Protection and Statistical Accuracy as Social Choices.” (with Schmutte, I.M.) *American Economic Review*, 109 (1), 171‑202, 2019.  
+- Abowd, John. “Modeling Endogenous Mobility in Earnings Determination.” (with McKinney, K.L., Schmutte, I.M.) *Journal of Business and Economic Statistics*, in press.  
+- Blau, Francine. “Women, Men, and Family.” In Susan Averett, Saul Hoffman, and Laura Argys (Eds.), (with Winkler, A.E.) Oxford/UK: Oxford University Press, 2018.  
+- Boyer, George. *The Winding Road to the Welfare State: Economic Insecurity and Social Welfare Policy in Britain*. Princeton, NJ, USA: Princeton University Press, 2018.  
+- Ehrenberg, Ronald. “In Pursuit of Tenure Track Faculty Positions: Career Progression and Satisfaction of Humanities and Social Science Doctorates.” (with Main, J.B., Prenovitz, S.) *in press*.  
+- Fields, Gary. *Employment and Development*. Oxford University Press, 2019.  
+- Fields, Gary. “Job Creation in a Multi‑Sector Labor Market Model for Developing Economies.” (with Basu, A., Chau, N., Kanbur, R.) *Oxford Economic Papers*, 71(1), 119‑144, January 2019.  
+- Fields, Gary. “Self‑Employment and Poverty in Developing Countries.” *IZA World of Labor*, 2019.  
+- Kahn, Larry. “Introduction to a Special Issue on the Impact of Immigrant Legalization Initiatives: International Perspectives on Immigration and the World of Work.” (with Cook, M., Gleeson, S.M., Griffith, K.) *Industrial and Labor Relations Review*, 71(4), 807‑822, 2018.  
+- Kahn, Larry. “Permanent Jobs, Employment Protection and Job Content.” *Industrial Relations*, 57(3), 569‑638, 2018.  
+- Lovenheim, Michael. “The Economics of Smoking Prevention.” (with DeCicca, P., Kenkel, D., Nesson, E.) *Oxford Research Encyclopedia of Economics and Finance*, April 2018.  
+- Lovenheim, Michael. “The Long‑Run Effect of Teacher Collective Bargaining.” (with Willén, A.) *American Economic Journal: Economic Policy*, forthcoming.  
+- Lovenheim, Michael. “The Competitive Effects of Online Education.” In Caroline Hoxby and Kevin Stange (Eds.), (with Deming D., Patteson, R.) *Productivity in Higher Education*, forthcoming.  
+- Vilhuber, Lars. “Effects of a Government‑Academic Partnership: Has the NSF‑Census Bureau Research Network Helped Improve the US Statistical System?” (with Weinberg, D.H., Abowd, J., Belli, R.F., Cressie, N., Folch, D.C., Holan, S.H., Levenstein, M.C., Olson, K.M., Reiter, J.P., Shapiro, M.D., Smyth, J.D., Soh, L.K., Spencer, B.D., Spielman, S.E., Wikle, C.K.) *Journal of Survey Statistics and Methodology*, https://doi.org/10.1093/jssam/smy023  
+- Vilhuber, Lars. “Relaunching the Journal of Privacy and Confidentiality.” *Journal of Privacy and Confidentiality*, 8(1), 2018.  
+- Vilhuber, Lars. “Remembering Stephen Fienberg.” (with Slavković, A.) *Journal of Privacy and Confidentiality*, 8(1), 2018.  
+- Vilhuber, Lars. “View from Academia: Making Confidential Data Part of Reproducible Research.” In *National Academies of Sciences, Engineering, and Medicine* (Ed.), *Methods to Foster Transparency and Reproducibility of Federal Statistics*, Washington DC: The National Academies Press, pp. 63‑66, 2019.  
+- Batt, Rosemary. “Are Lower Private Equity Returns the New Normal?” In M. Wright, K. Amess, N. Bacon, and D. Siegel (Eds.), (with Appelbaum, E.) *The Routledge Companion to Management Buyouts*. London, England: Routledge, 2018.  
+- Batt, Rosemary. “The Financial Model of the Firm, the ‘Future of Work’, and Employment Relations.” In A. Wilkinson, T. Dundon, J. Donaghey, and A. Colvin (Eds.), *The Routledge Companion to Employment Relations*. London, England: Routledge, 2018.  
+- Bell, Bradford. “State of the Science: Team Functioning and Performance.” In K. Hall, R. Coyle, & A. Vogel (Eds.), (with Kozlowski, S.W.J.) *Advancing Social and Behavioral Health Research through Cross‑Disciplinary Team Science: Principles for Success*. New York: Springer, forthcoming.  
+- Bell, Bradford. “Advancing Team Learning: Process Mechanisms, Knowledge Outcomes, and Implications.” In J.M. Levin & L. Argote (Eds.), *Handbook of Group and Organizational Learning*, (with Kozlowski, S.W.) Oxford, UK: Oxford University Press, in press.  
+- Bell, Bradford. “Talk and Let Talk: The Effects of Language Proficiency on Speaking Up and Competence Perceptions in Multinational Teams.” (with Li, J., Yuan, Y., Bazarova, N.) *To Appear in Group and Organization Management*, in press.  
+- Burton, M. Diane. “Do Start‑ups Pay Less?” (with Dahl, M.S., Sorenson, O.) *Industrial and Labor Relations Review*, 71(5), 1179‑1200, 2018.  
+- Collins, Christopher. “Expanding the Concept of Fit in Strategic Human Resource Management: An Examination of the Relationship between Human Resource Practices and Charismatic Leadership on Organizational Outcomes.” (with McClean, E.) *Human Resource Management*, 58(2), 187‑202, 2018.  
+- Hausknecht, John. “Initial and Longer‑Term Change in Unit‑Level Turnover Following Leader Succession: Contingent Effects of Outgoing and Incoming Leader Characteristics.” (with Li, H., Dragoni, L.) *Organization Science*, in press.  
+- Keller, J.R.H. “Posting and Slotting: How Hiring Processes Shape Quality of Hire and Compensation in Internal Labor Markets.” *Administrative Science Quarterly*, 64(4), 848‑878, 2018.  
+- McCarthy, John. “Catching Fire: Exploring Institutional Interdependencies in the Diffusion of Intra‑Organizational Knowledge.” *British Journal of Industrial Relations*, 57(1), 182‑201, 2019.  
+- Nishii, Lisa. “Leaders as HR Sensegivers: Four HR Implementation Behaviors that Create Strong HR Systems.” (with Paluch, R.) *Human Resource Management Review*, 28(3), 319‑323, 2018.  
+- Nishii, Lisa. “Culture’s Constraints: The Role of Situational Constrain in Cultural Systems.” In J.F. Rauthmann, R. Sherman, & D.C. Funder (Eds.), (with Gelfand, M.J., Caluori, N., Gordon, S., Raver, J., Leslie, L., & Lun, J.) *The Oxford Handbook of Psychological Situations*, 2018.  
+- Nishii, Lisa. “Leadership for Inclusive Workgroup Climates.” In B.M. Ferdman, J. Prime, & R.E. Riggio (Eds.), (with Leroy, H.L.) *Inclusive Leadership: Transforming Diverse Lives, Workplaces, and Societies*. Routledge, in press.  
+- Nishii, Lisa. “The Role of Inclusive Climates in Closing the Gender Gap.” In E. Kossek (Ed.), *Creating Gender‑Inclusive Organizations: Lessons from Research and Practice to Advance Women Leaders*. Toronto, Canada: University of Toronto Press, in press.  
+- Cook, Maria. “Introduction to a Special Issue on the Impact of Immigrant Legalization Initiatives: International Perspectives on Immigration and the World of Work.” (with Gleeson, S.M., Griffith, K., Kahn, L.) *Industrial and Labor Relations Review*, 71(4), 807‑822, 2018.  
+- Cook, Maria. “Immigration Detention: An Anglo Model.” (with Mainwaring, C.) *Migration Studies*, in press.  
+- Cook, Maria. “Portugal's Immigration and Integration Policies: A Case Apart?” *Journal of International Migration and Integration*, in press.  
+- Doellgast, Virginia. “From Dualization to Solidarity: Halting the Cycle of Precarity.” In V. Doellgast, N. Lillie, and V. Pulignano (Eds.), (with Lillie, N., Pulignano, V.) *Reconstructing Solidarity: Labour Unions, Precarious Work, and the Politics of Institutional Change in Europe*, Oxford, UK: Oxford University Press, 2018.  
+- (Additional references continue in the same format as listed in the original document.)

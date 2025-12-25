@@ -1,0 +1,65 @@
+Title: Conceptualizing emotion in information systems development
+
+**Paper Summary – “Conceptualizing Emotion in Information Systems Development”**  
+*Stacey, P.K. & Chiasson, M. (2014), Lancaster University Management School Working Paper 2014:5*
+
+---
+
+### Abstract  
+- **Goal**: Build a *contextual theory of appraisal* that can explain emotional processes in Information Systems Development (ISD).  
+- **Rationale**: Managers and ISD professionals often lack the capacity to handle emotionality (both positive and negative), yet ISD literature rarely focuses on emotion.  
+- **Approach**: Inductively review four major streams of emotion theory – feeling‑centered, traditional cognitivist, contemporary cognitivist, and socio‑cultural – and combine insights from *process appraisal theory* with concepts from *structuration theory*.  
+- **Contribution**: The resulting *Contextualized Appraisal Theory (CAT)* offers a new theoretical lens for ISD research.  
+- **Keywords**: emotion, information systems development, appraisal theory, structuration theory, theoretical lens.
+
+---
+
+### Introduction  
+1. **Why Emotion Matters in ISD**  
+   - Emotion has been flagged as a concern in ISD since the early 1970s (Argyris, 1971).  
+   - Emotional problems can obstruct rational plans and planned ISD work (methods, architectures, etc.).  
+   - Managers and MIS professionals often lack skills to manage emotionality (Argyris, 1971).  
+   - Emotional aspects need to be addressed alongside cognitive aspects (McGrath, 2002).  
+   - Resolving emotional misapprehensions improves team bonding and esprit de corps (Humphrey et al., 1991).  
+   - Emotions serve as motivational resources, influencing priorities and actions (Fredrickson, 2001; Fineman, 2003; Lazarus, 1991).  
+   - Even rational actions are “suffused” with emotion (Kunda, 1990; Scherer, 1987; Norman, 2002).  
+   - When rational plans fail, improvisation becomes essential (Orlikowski, 1996; Ciborra, 2002).  
+   - Understanding emotion is key to grasping both planned and extemporaneous ISD processes.  
+   - Few ISD studies focus directly on emotion, indicating a gap.  
+   - Calls for sociomaterial lenses in ISD (Orlikowski & Scott, 2007) suggest emotion theory could fill this need.
+
+2. **Aims**  
+   - Develop a *Type II* theoretical lens (Gregor, 2006) – a *Contextualized Appraisal Theory (CAT)* – to explain emotional phenomena in ISD.  
+   - Inductively examine the substance and heritage of various emotion theories, grouping them into four streams.  
+   - Base the model on *process appraisal theory* (Scherer, 1987) and extend it with *structuration theory* (Giddens, 1984).  
+   - CAT will clarify:  
+     - What emotion shapes (evaluation of ISD phenomena → actions/adaptations).  
+     - What shapes emotion (interpretive schemes, assumptive stocks, prior experiences, ongoing sense‑making).
+
+3. **Emotion vs. Mood**  
+   - Emotions: short‑lived, intense, highly stimulus‑responsive (“spiky”).  
+   - Moods: longer‑lasting, less sensitive to discrete stimuli, still affect overall affective tone.  
+
+---
+
+### Methodology  
+*(Not provided in the supplied text.)*  
+- The paper describes an *inductive* examination of emotion theory streams and a theoretical synthesis, but no empirical or data‑collection methods are detailed in the excerpt.
+
+---
+
+### Results  
+*(Not provided in the supplied text.)*  
+- The authors present the *Contextualized Appraisal Theory (CAT)* as the main theoretical outcome, but quantitative or qualitative results are not shown in the provided passage.
+
+---
+
+### Conclusion  
+*(Not provided in the supplied text.)*  
+- The paper claims CAT offers a comprehensive lens for studying emotion in ISD and addresses the theoretical deficiency noted in the introduction.  
+- Future research directions are implied (e.g., applying CAT to empirical ISD contexts, exploring sociomaterial implications), but specific suggestions are absent from the excerpt.
+
+---
+
+### References  
+*(The reference list is not included in the provided text; therefore, it cannot be reproduced here.)*

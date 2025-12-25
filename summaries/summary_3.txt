@@ -1,0 +1,51 @@
+Title: Agentic AI and Multiagentic: Are We Reinventing the Wheel?
+
+**Abstract**  
+- Highlights the rise of the buzz‑words “Agentic AI” and “Multiagentic AI” in generative‑AI discourse.  
+- Argues that these terms are being used interchangeably with the well‑established AI concepts of *intelligent agents* and *multi‑agent systems (MAS)*.  
+- Reviews the social‑science origins of “agentic” (Bandura, 1986) and philosophical intentional‑system theory (Dennett, 1971).  
+- Summarises foundational agent work (Wooldridge, Jennings, BDI models, reactive agents).  
+- Discusses recent LLM‑powered agent platforms and open‑source orchestration frameworks.  
+- Concludes that the new terminology merely re‑labels existing ideas and risks “reinventing the wheel.”  
+- Calls for rigorous use of established terminology and integration of MAS standards (communication languages, coordination, trust, etc.) into the LLM‑era.
+
+---
+
+**Introduction**  
+- Contextualises the resurgence of autonomous software agents thanks to LLM breakthroughs.  
+- Mentions high‑profile predictions (e.g., Bill Gates’ “personal AI assistant”) and industry chatter that has popularised “Agentic AI” and “Multiagentic.”  
+- Raises the core question: *Are these genuinely new concepts or just new names for long‑standing agent research?*  
+- Outlines the paper’s agenda: revisit the social‑psychology and philosophical roots of agency, survey classic AI agent literature, analyse contemporary LLM‑based agent platforms, and evaluate the semantic overlap.  
+- Emphasises the need for scientific rigor: a thorough survey of the state of the art before adopting buzz‑words.
+
+---
+
+**Methodology**  
+*(inferred from the structure and content of the paper)*  
+- Conducted a comprehensive literature review of:  
+  - Social‑cognitive theory (Bandura) and philosophical intentional‑system theory (Dennett).  
+  - Foundational AI agent texts (Wooldridge, Jennings, Shoham).  
+  - Recent LLM‑based agent frameworks and multi‑agent orchestration tools.  
+- Systematised key agent properties (autonomy, reactivity, proactivity, social capability).  
+- Mapped contemporary “agentic” terminology onto classical agent concepts.  
+- Evaluated the use of MAS standards (communication protocols, coordination/cooperation algorithms, negotiation, trust/reputation mechanisms) in new LLM‑driven systems.  
+- Identified gaps where the buzz‑word usage diverges from established definitions.
+
+---
+
+**Results**  
+- **Conceptual Overlap**: “Agentic AI” largely corresponds to the classic *intelligent agent* abstraction; “Multiagentic AI” maps onto *multi‑agent systems*.  
+- **Terminology Misuse**: The buzz‑words are often employed without recognising the rich, decades‑old theoretical and practical foundations of MAS.  
+- **Integration Opportunities**: Existing MAS standards (e.g., FIPA communication languages, argumentation protocols, virtual‑organisation frameworks) can be leveraged to give LLM‑based agents a solid, interoperable foundation.  
+- **Risk of Reinvention**: Without careful terminology, new research may duplicate earlier work or overlook proven coordination and negotiation techniques.
+
+---
+
+**Conclusion**  
+- Reiterates that “Agentic AI” and “Multiagentic AI” are essentially re‑labelings of well‑established AI concepts.  
+- Urges the community to adopt precise, historically grounded terminology and to build upon the wealth of MAS research rather than treating LLM‑powered agents as a completely novel paradigm.  
+- Calls for future research to:  
+  1. Integrate LLM capabilities with proven MAS architectures (reactive, deliberative, BDI, hybrid).  
+  2. Apply and extend MAS communication, coordination, and trust/reputation standards to LLM agents.  
+  3. Investigate new challenges introduced by generative models (e.g., hallucination, alignment) within the agentic framework.  
+- Concludes that embracing scientific rigor and existing knowledge will accelerate progress and avoid “reinventing the wheel.”

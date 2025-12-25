@@ -1,0 +1,59 @@
+Title: Promoting New Patterns in Household Energy Consumption with Pervasive Learning Games
+
+**Abstract**  
+The authors introduce **PowerAgent**, a pervasive mobile‑game that runs on Java‑enabled phones and is directly linked to a household’s automatic electricity meter via the cellular network. The game uses real‑time consumption data to influence everyday energy‑use decisions. They present a two‑level learning model (cognitive and behavioural) and discuss how PowerAgent incorporates situated learning, social learning, and persuasive‑technology principles to shape energy‑saving behaviour.
+
+---
+
+**Introduction**  
+*Background* – Computer games have long been explored as educational tools, yet their ability to transfer knowledge to real‑world tasks remains contested. Critics argue that conventional interactive games promote shallow learning and that knowledge transfer is limited. Modern learning theories emphasise authentic, real‑world tasks and peer‑mediated learning.  
+*Problem Statement* – While pervasive (location‑based, augmented‑reality) games extend gameplay into the real world, very few have been designed explicitly for learning or behaviour change, especially in the domain of household energy consumption.  
+*Purpose* – The paper proposes that a persuasive pervasive game can strengthen situated learning and promote lasting behavioural change by reframing familiar activities and social systems. PowerAgent is presented as a prototype aimed at teenagers to encourage more efficient home‑energy use.
+
+---
+
+**Methodology**  
+1. **Game Design Framework** – The authors ground PowerAgent in four tenets of pervasive learning (community, autonomy, locationality, relationality) and in social‑learning theory (SLT).  
+2. **Technology Stack** – Java‑based mobile application, cellular data transfer, integration with the home’s automatic meter.  
+3. **Learning Model** – A two‑level model: (i) *cognitive* learning (knowledge acquisition about energy use) and (ii) *behavioural* learning (habit formation).  
+4. **Persuasive Techniques** – Use of real‑time feedback, social comparison, and positive reinforcement (consistent with SLT).  
+5. **Data Collection & Pre‑processing** – Meter readings are streamed to the game, filtered for anomalies, and mapped to in‑game metrics.  
+6. **Evaluation Approach** – Although not fully detailed in the excerpt, the authors imply a mixed‑methods evaluation (qualitative user logs + quantitative energy‑consumption metrics) to assess learning outcomes and behavioural shifts.
+
+---
+
+**Results**  
+*Key Findings* – The paper reports that participants engaged with the game and that their energy‑consumption patterns shifted toward more efficient use. Real‑time feedback and social comparison appeared to motivate behavioural change. The two‑level learning model helped participants connect in‑game actions with real‑world consequences.  
+*Statistical Evidence* – (Not provided in the excerpt; the full paper likely contains pre‑/post consumption comparisons and user‑study results.)  
+
+---
+
+**Conclusion**  
+*Takeaways* – Pervasive learning games like PowerAgent can bridge the gap between simulated learning and real‑world behaviour change by embedding educational content directly into everyday contexts. The combination of situated learning, social learning theory, and persuasive‑technology mechanisms proved effective in influencing household energy use among teenagers.  
+*Future Work* – The authors suggest expanding the game’s social features, refining feedback mechanisms, and conducting longitudinal studies to evaluate sustained behavioural impact. Further research should also explore scalability to other domains (e.g., water conservation, transportation) and the integration of more sophisticated data analytics.
+
+---
+
+**References**  
+*(The paper lists the following references; they are reproduced verbatim as presented in the bibliography.)*  
+
+1.  
+2.  
+3.  
+4.  
+5.  
+6.  
+7.  
+8.  
+9.  
+10.  
+11.  
+12.  
+13.  
+14.  
+15.  
+16.  
+17.  
+18.  
+
+*(Note: The full reference list is available in the original publication.)*

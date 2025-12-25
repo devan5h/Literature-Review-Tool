@@ -1,0 +1,89 @@
+Title: Beyond competence: digital literacies as knowledge practices, 
+
+and implications for learner development
+
+**Abstract**  
+*(The paper’s own abstract was not included in the text you supplied, so the following is a concise reconstruction based on the content that follows.)*  
+The authors argue that higher‑education institutions are failing to equip learners with the deep digital capabilities needed in a technology‑rich, networked world.  They contend that “digital literacies” should be understood as situated knowledge practices rather than mere technical competence, and that current competence‑based curricula do not adequately support the development of these practices.  Drawing on a JISC‑funded study (Learning Literacies for a Digital Age – LLiDA), they review the literature, analyse institutional documents and examples of digital‑literacy support, and propose implications for curriculum design and learner development.
+
+---
+
+### Introduction  
+- **Context & Problem**: Rapid shifts toward networked communities, digital citizenship, and knowledge‑work demand that higher education foster robust digital capabilities.  
+- **Critique of Current Practices**:  
+  - E‑learning is often treated as a delivery mechanism rather than a means to explore disciplinary knowledge in digital contexts.  
+  - Competence‑based curricula and standardised qualifications dominate, yet effective digital learning is not driven by such approaches.  
+  - Informal, networked learning is celebrated, but benefits tend to accrue to those already possessing educational capital.  
+- **Research Motivation**: To investigate how learners develop digital literacies that support learning goals in a world where knowledge is predominantly communicated digitally, and to translate findings into actionable curricular and institutional interventions.
+
+---
+
+### Methodology  
+The study was part of the JISC‑funded LLiDA project.  Key methods (reported in detail elsewhere) include:  
+
+| Method | Description |
+|--------|-------------|
+| Literature review | Intersections of learning, e‑learning, literacy, and the digital. |
+| Competence‑framework review | UK, European, and English‑speaking education systems. |
+| Practical‑examples analysis | 40+ cases of digital‑literacy support from UK HEIs. |
+| Institutional‑audit analysis | 16 audits + 60 strategic documents on digital‑literacy practice. |
+
+These approaches enabled the authors to examine both theoretical definitions and real‑world institutional practices.
+
+---
+
+### Results (Key Findings)  
+*The paper’s explicit “Results” section is not shown, but the literature‑review discussion yields the following insights:*  
+
+1. **Digital Literacies as Situated Knowledge Practices**  
+   - Align with Street’s view of literacy as “social practices of using codes for making and exchanging meanings.”  
+   - Require foundational skills (reading, writing, numeracy) plus digital‑specific practices.  
+
+2. **Four Expected Properties**  
+   - **Foundational**: Digital literacies build on core literacy skills and have lifelong, cross‑contextual impact.  
+   - **Extended Practice**: Mastery requires continued, context‑rich practice; personal styles emerge.  
+   - **Interactional**: Performance depends on both learner dispositions (confidence, self‑efficacy) and environmental affordances (tech, social support).  
+   - **Evolving**: Rapid tech change (screen‑based attention, hyperlinked media, web‑2.0 tools) continuously reshapes what counts as literacy.  
+
+3. **Evidence of Transfer Issues**  
+   - Learners find it difficult to transfer digital skills from one environment to another, suggesting that tacit, situational knowledge is crucial.  
+
+4. **Implications for Higher Education**  
+   - Curricula must move beyond “competence” to embed digital literacy as a pervasive, context‑dependent practice.  
+   - Institutional support (strategic documents, audit findings) shows uneven implementation; best‑practice examples illustrate how to scaffold learning.
+
+---
+
+### Conclusion (Take‑aways & Future Directions)  
+*The paper’s formal conclusion is not provided, but the discussion points to the following:*  
+
+- **Take‑aways**  
+  - Digital literacies are *knowledge practices* that extend beyond technical skills.  
+  - Effective learning in a digital age requires curricula that integrate these practices into everyday academic work.  
+  - Institutional policies must recognize the situated, evolving nature of digital literacy and provide sustained, context‑rich support.  
+
+- **Future Research**  
+  - Examine how tacit, situational knowledge mediates transfer of digital skills.  
+  - Investigate long‑term outcomes of embedding digital literacies in curriculum.  
+  - Explore the role of digital citizenship and networked communities in shaping learner agency.
+
+---
+
+### References  
+*(As provided in the paper text; no formatting changes.)*  
+
+- Downes, J. (2005).  
+- Walton, G., et al. (2007).  
+- Anderson, T. (2008).  
+- NIACE (2008).  
+- Redecker, C. (2009).  
+- Siemens, G. (2006).  
+- Jenkins, H. (2006).  
+- Ivanic, G., et al. (2007).  
+- Goodyear, R., & Ellis, R. (2008).  
+- Candy, P. (1991).  
+- Engestrom, Y. (1999).  
+- Cushman, K. (2004).  
+- JISC/British Library (2008).  
+
+*(The full reference list in the original document likely contains additional entries; only those cited in the excerpt are shown here.)*

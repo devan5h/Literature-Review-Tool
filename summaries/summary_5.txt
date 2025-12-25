@@ -1,0 +1,51 @@
+Title: Intersectionality as a Regulative Ideal
+
+**Abstract**  
+- Intersectionality is most usefully understood not as a single theoretical claim but as a *regulative ideal*: a guiding methodological and practical principle.  
+- Treating existing classification schemes as “indefinitely mutually informing” helps activists and scholars reveal and resist inequality.  
+- As an ideal, intersectionality offers a growing set of heuristics for social‑scientific research and the construction of multifaceted political coalitions, avoiding the “regress problems” that plague more literal interpretations of the thesis.
+
+**Introduction**  
+- The term “intersectionality” is invoked across diverse domains (social‑science, law, identity politics, fuzzy‑set theory, multifactor analysis, causal modeling).  
+- Interpreting it as a general hypothesis in any domain leads to regress problems: if social kinds are intersections of an unbounded number of factors, there is no principled way to carve reality or privilege one grouping over another.  
+- The authors argue that modelling intersectionality as a regulative ideal dissolves these regress concerns.  
+- The ideal requires that classification schemes be treated as mutually informing, empirically justified, and used to expose injustice.  
+- The paper builds on black‑feminist scholarship and the view of intersectionality as a heuristic device or “attention‑guiding” principle (Anthias 1998; Bailey 2009; Cho et al. 2013, etc.).  
+- The authors outline the paper: motivation (§1), review of leading interpretations (§2), regress problems (§3), methodological promise (§4), regulative‑ideal account (§5), and two case studies.
+
+**Methodology**  
+- The paper is theoretical; its “methodology” consists of a critical analysis of existing interpretations of intersectionality, identification of regress problems, and a conceptual reconstruction that casts intersectionality as a regulative ideal.  
+- The authors systematically review key texts (e.g., Crenshaw 1989, 1991; Collins 2003; Hancock 2007b; McCall 2005; Bright et al. 2016) and assess how each interprets intersectionality.  
+- They then evaluate each interpretation for regress problems and argue that a methodological (regulative) reading best avoids these pitfalls.
+
+**Results**  
+- The conceptual analysis shows that when intersectionality is treated as a regulative ideal, the regress problem disappears: there is no need to decide which classification scheme is “correct”; instead, schemes are used iteratively to illuminate injustice.  
+- The ideal unifies disparate interpretations (methodological, political, ontological) by positioning them as different instantiations of the same guiding principle.  
+- The authors illustrate the utility of the regulative ideal through two case studies—one from social‑science research and one from intersectional activism—demonstrating how the ideal informs research design and coalition building.
+
+**Conclusion**  
+- Intersectionality is most fruitful when conceived as a regulative ideal rather than a single theory.  
+- This framing provides a practical, empirically grounded approach that can be applied across disciplines and activist contexts.  
+- Future research should explore how the ideal can be operationalized in specific methodological tools (e.g., fuzzy‑set analysis, causal modeling) and how it can guide the formation of inclusive, flexible political coalitions.
+
+**References**  
+*(The paper’s reference list was not included in the supplied text. The citations mentioned in the introduction are:)*  
+
+- Anthias, 1998; Anthias, 2009  
+- Bailey, 2009  
+- Beck, 2009 (not cited)  
+- Bright, Malinsky, & Thompson, 2016  
+- Carastathis, 2014b  
+- Crenshaw, 1989; Crenshaw, 1991; Crenshaw, 1991 (repeated)  
+- Collins, 2003  
+- Collins, 2015 (course syllabus)  
+- Cole, 2009  
+- Dubrow, 2013  
+- Else‑Quest & Hyde, 2016  
+- Hancock, 2007a; Hancock, 2007b  
+- McCall, 2005  
+- Nash, 2008  
+- Shields, 2008  
+- Young, 1994  
+
+*(For a complete reference list, please consult the final published version of the paper in *Ergo*.)*
